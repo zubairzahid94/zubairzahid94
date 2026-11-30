@@ -1,6 +1,6 @@
 ### Hi, I'm Zubair Zahid
 
-I'm a full-stack software engineer. I build web applications end to end, from the database and APIs to the frontend and the AWS infrastructure they run on.
+I'm a full-stack software engineer. I build web applications end to end, from the database and APIs to the frontend and the infrastructure they run on.
 
 I care about the decisions that are hard to change later, like how data is modelled and how things hold up as usage grows.
 
